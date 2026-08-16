@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  /* Base surface & text colors — "Void and Neon" */
+  --background: #0a0a0b;
+  --foreground: #e5e2e3;
+  --surface: #161618;
+  --border: rgba(255, 255, 255, 0.1);
+  --muted-foreground: #c5c9ac;
+
+  /* Brand */
+  --primary: #caf300; /* Electric Lime */
+  --primary-foreground: #0a0a0b;
+  --secondary: #00eefc; /* Neon Cyan */
+  --secondary-foreground: #00363a;
+
+  /* Semantic colors — financial meaning */
+  --success: #caf300; /* positive trends reuse Electric Lime, per spec */
+  --success-foreground: #0a0a0b;
+  --danger: #ff0055; /* Magenta, per spec */
+  --danger-foreground: #ffffff;
+  --warning: #ffd60a;
+  --warning-foreground: #0a0a0b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-lexend);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Hide the native disclosure triangle so <details>/<summary> FAQ items use our own +/x icon */
+summary {
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out both;
+}
