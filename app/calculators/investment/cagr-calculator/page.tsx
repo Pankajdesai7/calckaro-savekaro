@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Calculate the Compound Annual Growth Rate (CAGR) between an initial and final investment value to evaluate historic performance.",
   alternates: {
-    canonical: "/cagr-calculator",
+    canonical: "/calculators/investment/cagr-calculator",
   },
 };
 
@@ -37,7 +37,11 @@ export default function CAGRCalculatorPage() {
     <div className="px-6 py-16">
       <div className="mx-auto max-w-6xl">
         <Breadcrumbs
-          items={[{ label: "Home", href: "/" }, { label: "CAGR Calculator" }]}
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Investment", href: "/calculators/investment" },
+            { label: "CAGR Calculator" },
+          ]}
         />
 
         <h1 className="font-heading text-3xl font-bold text-foreground sm:text-4xl">

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Calculate returns on a Step-up SIP where your monthly investment increases every year. See how rising contributions accelerate wealth creation.",
   alternates: {
-    canonical: "/step-up-sip-calculator",
+    canonical: "/calculators/investment/step-up-sip-calculator",
   },
 };
 
@@ -39,6 +39,7 @@ export default function StepUpSIPCalculatorPage() {
         <Breadcrumbs
           items={[
             { label: "Home", href: "/" },
+            { label: "Investment", href: "/calculators/investment" },
             { label: "Step-up SIP Calculator" },
           ]}
         />

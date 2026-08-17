@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Calculate the future value of your monthly SIP investments. Model compounding growth, invested amount, and estimated returns instantly.",
   alternates: {
-    canonical: "/sip-calculator",
+    canonical: "/calculators/investment/sip-calculator",
   },
 };
 
@@ -37,7 +37,11 @@ export default function SIPCalculatorPage() {
     <div className="px-6 py-16">
       <div className="mx-auto max-w-6xl">
         <Breadcrumbs
-          items={[{ label: "Home", href: "/" }, { label: "SIP Calculator" }]}
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Investment", href: "/calculators/investment" },
+            { label: "SIP Calculator" },
+          ]}
         />
 
         <h1 className="font-heading text-3xl font-bold text-foreground sm:text-4xl">

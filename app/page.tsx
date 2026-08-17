@@ -7,8 +7,19 @@ import StaggeredReveal from "@/components/home/StaggeredReveal";
 import FAQAccordion from "@/components/calculators/FAQAccordion";
 import FAQSchema from "@/components/calculators/FAQSchema";
 import JsonLd from "@/components/seo/JsonLd";
-import { CALCULATORS } from "@/lib/calculators";
+import { CALCULATORS, getCalculatorPath } from "@/lib/calculators/registry";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+
+const FEATURED_SLUGS = [
+  "sip-calculator",
+  "step-up-sip-calculator",
+  "lumpsum-calculator",
+  "cagr-calculator",
+];
+
+const FEATURED_CALCULATORS = CALCULATORS.filter((calc) =>
+  FEATURED_SLUGS.includes(calc.slug)
+);
 
 export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
@@ -93,8 +104,14 @@ export default function Home() {
           Pick a Calculator to Get Started
         </h2>
         <StaggeredReveal className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {CALCULATORS.map((calculator) => (
-            <CalculatorCard key={calculator.href} {...calculator} />
+          {FEATURED_CALCULATORS.map((calculator) => (
+            <CalculatorCard
+              key={calculator.slug}
+              href={getCalculatorPath(calculator)}
+              title={calculator.title}
+              description={calculator.shortDescription}
+              icon={calculator.icon}
+            />
           ))}
         </StaggeredReveal>
       </section>

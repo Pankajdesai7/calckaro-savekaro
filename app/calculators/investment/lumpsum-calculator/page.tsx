@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "Calculate the future value of a one-time lumpsum investment. See how compounding grows a single upfront amount over time.",
   alternates: {
-    canonical: "/lumpsum-calculator",
+    canonical: "/calculators/investment/lumpsum-calculator",
   },
 };
 
@@ -39,6 +39,7 @@ export default function LumpsumCalculatorPage() {
         <Breadcrumbs
           items={[
             { label: "Home", href: "/" },
+            { label: "Investment", href: "/calculators/investment" },
             { label: "Lumpsum Calculator" },
           ]}
         />
