@@ -9,6 +9,8 @@ import {
 } from "@/lib/calculators/registry";
 
 const STATIC_ROUTES = [
+  { path: "/gold-rate-today", priority: 0.9, changeFrequency: "daily" as const },
+  { path: "/silver-rate-today", priority: 0.9, changeFrequency: "daily" as const },
   { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" as const },
   { path: "/terms-of-service", priority: 0.3, changeFrequency: "yearly" as const },
   { path: "/disclaimer", priority: 0.3, changeFrequency: "yearly" as const },
